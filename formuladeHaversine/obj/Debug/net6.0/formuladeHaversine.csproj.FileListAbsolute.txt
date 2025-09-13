@@ -1,0 +1,14 @@
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\bin\Debug\net6.0\formuladeHaversine.exe
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\bin\Debug\net6.0\formuladeHaversine.deps.json
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\bin\Debug\net6.0\formuladeHaversine.runtimeconfig.json
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\bin\Debug\net6.0\formuladeHaversine.dll
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\bin\Debug\net6.0\formuladeHaversine.pdb
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\obj\Debug\net6.0\formuladeHaversine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\obj\Debug\net6.0\formuladeHaversine.AssemblyInfoInputs.cache
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\obj\Debug\net6.0\formuladeHaversine.AssemblyInfo.cs
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\obj\Debug\net6.0\formuladeHaversine.csproj.CoreCompileInputs.cache
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\obj\Debug\net6.0\formuladeHaversine.dll
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\obj\Debug\net6.0\refint\formuladeHaversine.dll
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\obj\Debug\net6.0\formuladeHaversine.pdb
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\obj\Debug\net6.0\formuladeHaversine.genruntimeconfig.cache
+C:\Users\victor\source\repos\formuladeHaversine\formuladeHaversine\obj\Debug\net6.0\ref\formuladeHaversine.dll
